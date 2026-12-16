@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kaiwen Yang | Mathematics at Tongji University</title>
-<meta name="description" content="Kaiwen Yang, PhD student at Tongji University. Research in convex geometry, geometric analysis, and AI for mathematics. Papers, education, and CV.">
+<meta name="description" content="Kaiwen Yang, PhD student at Tongji University. Research in convex geometry, geometric analysis, and AI for mathematics. Selected honors, publications, and CV.">
 <meta name="author" content="Kaiwen Yang">
 <link rel="canonical" href="https://kaiwenyang0513-cell.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23096561' stroke-width='2'%3E%3Ccircle cx='24' cy='24' r='21'/%3E%3Cellipse cx='24' cy='24' rx='11' ry='21' transform='rotate(40 24 24)'/%3E%3Cellipse cx='24' cy='24' rx='11' ry='21' transform='rotate(-40 24 24)'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='4' fill='%23cd5b27'/%3E%3C/svg%3E">
@@ -57,12 +57,10 @@ h3 a:hover{text-decoration:underline;text-underline-offset:4px}
 .papers strong{font-weight:600;color:#2b4242}
 .resources{gap:16px}
 .resources a{font-size:14px;white-space:nowrap}
-#education{margin-top:30px}
 .records{margin-top:18px}
-.records li{display:grid;grid-template-columns:135px 1fr;gap:20px;line-height:1.55;margin-top:9px}
+.records li{display:grid;grid-template-columns:135px 1fr auto;align-items:baseline;gap:20px;line-height:1.55;margin-top:9px}
 .date{color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px}
-.record-title{font-weight:550;color:var(--ink)}
-.school{color:var(--muted);font-size:15px}
+.share{color:var(--muted);white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums;justify-self:end}
 footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;color:var(--muted);font-size:13px}
 .print-only{display:none}
 @media screen and (min-width:691px){
@@ -85,10 +83,12 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
   .chinese{display:block;margin:8px 0 0;font-size:21px}
   .bio{font-size:16px}.contact{gap:10px 20px}.contact a{font-size:14px}
   h2{font-size:27px;gap:12px}h3{font-size:21px}
-  section,#education{margin-top:37px}
+  section{margin-top:37px}
   .papers li{display:block;padding:17px 0}.papers li:last-child{padding-bottom:0}
   .resources{margin-top:8px;gap:20px}.resources a{line-height:1.75}
-  #honors .records li{grid-template-columns:81px 1fr;gap:10px;display:grid;margin-top:10px}  .records li{display:block;margin-top:18px}.date{display:block;font-size:14px;margin-bottom:2px}
+  .records li{grid-template-columns:81px 1fr;gap:2px 10px;margin-top:14px}
+  .date{font-size:14px}
+  .share{grid-column:2;justify-self:start}
   footer{margin-top:35px}
 }
 @media(max-width:380px){.mark{display:none}nav div{width:100%;justify-content:space-between;gap:6px}.chinese{font-size:19px}h1{font-size:clamp(28px,8.45vw,32px)}}
@@ -103,17 +103,17 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
   h1{font-size:30pt;margin:0 0 4pt}
   .print-contact{font-size:10pt;line-height:1.5}
   .print-contact a+a{margin-left:12pt}
-  section,#education{margin-top:19pt}
+  section{margin-top:19pt}
   h2{font-size:16pt;margin-bottom:4pt}
   h3{font-size:12pt;line-height:1.2;letter-spacing:0}
   a{color:var(--accent);text-decoration:none}
-  .papers li{padding:8pt 0;gap:8pt;display:grid;grid-template-columns:minmax(0,1fr) auto;break-inside:avoid}
-  .papers p,.venue,.resources a,.date,.school{font-size:9.5pt;line-height:1.35}
+  .papers li{padding:12pt 0;gap:8pt;display:grid;grid-template-columns:minmax(0,1fr) auto;break-inside:avoid}
+  .papers p,.venue,.resources a,.date,.share{font-size:9.5pt;line-height:1.35}
   .papers p{margin-top:2pt}.venue{display:block}
   .resources{margin-top:0;gap:7pt}
-  .records{margin-top:4pt}
-  .records li{display:grid;grid-template-columns:87pt 1fr;gap:7pt;margin-top:3pt;line-height:1.35;font-size:9.5pt}
-  .school{display:block;margin-top:1pt}.records li+li{margin-top:6pt}
+  .records{margin-top:10pt}
+  .records li{display:grid;grid-template-columns:71pt 1fr auto;gap:7pt;margin-top:3pt;line-height:1.35;font-size:9.5pt}
+  .records li+li{margin-top:8pt}
 }
 </style>
 </head>
@@ -131,7 +131,6 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
   <div>
     <a href="#honors">Honors</a>
     <a href="#publications">Publications</a>
-    <a href="#education">Education</a>
     <a href="Kaiwen-Yang-CV.pdf" aria-label="Curriculum vitae, PDF">CV <span aria-hidden="true">↗</span></a>
   </div>
 </nav>
@@ -160,10 +159,9 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
 <section id="honors">
   <h2>Selected Honors</h2>
   <ul class="records">
-    <li><span class="date">2026</span><span>National Scholarship for Doctoral Students</span></li>
-    <li><span class="date">2024</span><span>Tongji University Pursuit of Excellence Scholarship</span></li>
-    <li><span class="date">2024</span><span>Tongji University Scholarship for Incoming PhD Students</span></li>
-    <li><span class="date">2021–2023</span><span>National Scholarship for Undergraduate Students</span></li>
+    <li><span class="date">2026</span><span>National Scholarship for Doctoral Students</span><span class="share">Approx. top 2%</span></li>
+    <li><span class="date">2024</span><span>Tongji University Pursuit of Excellence Scholarship</span><span class="share">Approx. top 0.02%</span></li>
+    <li><span class="date">2021–2023</span><span>National Scholarship for Undergraduate Students</span><span class="share">Approx. top 1%</span></li>
   </ul>
 </section>
 
@@ -218,13 +216,6 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
   </ol>
 </section>
 
-<section id="education">
-  <h2>Education</h2>
-  <ul class="records">
-    <li><span class="date">2024–Present</span><div><span class="record-title">PhD student in Pure Mathematics</span><div class="school">Tongji University · Advised by Ge Xiong</div></div></li>
-    <li><span class="date">2020–2024</span><div><span class="record-title">BSc in Mathematics and Applied Mathematics</span><div class="school">Tongji University</div></div></li>
-  </ul>
-</section>
 </main>
 <footer><span>© 2026 Kaiwen Yang</span><a href="#top">Back to top ↑</a></footer>
 </div>
