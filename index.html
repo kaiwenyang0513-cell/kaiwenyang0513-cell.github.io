@@ -8,114 +8,7 @@
 <meta name="author" content="Kaiwen Yang">
 <link rel="canonical" href="https://kaiwenyang0513-cell.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23096561' stroke-width='2'%3E%3Ccircle cx='24' cy='24' r='21'/%3E%3Cellipse cx='24' cy='24' rx='11' ry='21' transform='rotate(40 24 24)'/%3E%3Cellipse cx='24' cy='24' rx='11' ry='21' transform='rotate(-40 24 24)'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='4' fill='%23cd5b27'/%3E%3C/svg%3E">
-<style>
-:root{--text:#243539;--ink:#142e32;--muted:#566768;--accent:#05685f;--line:#d7e1df;--serif:Georgia,"Times New Roman",serif}
-*{box-sizing:border-box}
-html{scroll-padding-top:24px}
-body{margin:0;background:#fff;color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{width:min(910px,88%);margin:auto}
-a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#91b5ae;text-underline-offset:3px}
-a:hover,a:focus-visible{color:#974119;text-decoration-color:currentColor}
-a:focus-visible{outline:2px solid #e8ae85;outline-offset:4px}
-nav,nav div,footer,.contact,.resources{display:flex;align-items:center}
-nav,footer{justify-content:space-between}
-nav{padding:23px 0 18px;border-bottom:1px solid var(--line)}
-nav div{gap:32px}
-nav a,footer a,.resources a,.contact a{text-decoration:none;font-size:14px;font-weight:500}
-nav a{color:#34484b}
-nav a:hover,.resources a:hover,.contact a:hover,footer a:hover{text-decoration:underline}
-.mark{display:flex;color:var(--accent)}
-.mark svg{height:39px;width:39px}
-nav div a:last-child{color:var(--accent)}
-h1,h2,h3,p,ol,ul{margin:0}
-h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);line-height:1.2}
-#about{display:grid;grid-template-columns:minmax(0,1fr) 225px;column-gap:6%;align-items:center;padding:44px 0 0}
-h1{font-size:clamp(39px,4.8vw,52px);letter-spacing:-.04em}
-@media screen{
-  h1{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-weight:300}
-  h1 b{font-weight:650}
-}
-.chinese{margin-left:.45em;vertical-align:.19em;font:400 .45em/1.3 "Songti SC","STSong","Noto Serif CJK SC",serif;color:#496263;white-space:nowrap;letter-spacing:.09em}
-.bio{margin-top:19px}
-.bio p+p{margin-top:14px}
-.contact{flex-wrap:wrap;gap:8px 25px;margin-top:12px}
-.contact a{display:inline-flex;gap:7px;align-items:center;font-size:15px}
-.contact svg{width:17px;height:17px}
-.portrait{position:relative;aspect-ratio:6/7;overflow:hidden;border-radius:7px;grid-area:1/2/2/3;background:#edf0ec}
-.portrait img{display:block;position:absolute;bottom:0;left:-98%;width:233.3333%;height:auto}
-section{margin-top:44px}
-h2{font-size:32px;letter-spacing:-.025em;display:flex;align-items:center;gap:22px;margin-bottom:5px}
-h2::after{content:"";background:var(--line);height:1px;flex:1}
-ol,ul{list-style:none;padding:0}
-.papers li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:24px;padding:20px 0}
-.papers li+li{border-top:1px solid #e9eeed}
-h3{font-size:22px;line-height:1.35;letter-spacing:-.012em;text-wrap:pretty}
-h3 a{color:var(--ink);text-decoration:none}
-h3 a:hover{text-decoration:underline;text-underline-offset:4px}
-.papers p,.venue{font-size:15px;color:var(--muted);line-height:1.55}
-.papers p{margin-top:5px}
-.papers strong{font-weight:600;color:#2b4242}
-.resources{gap:16px}
-.resources a{font-size:14px;white-space:nowrap}
-.records{margin-top:18px}
-.records li{display:grid;grid-template-columns:135px 1fr auto;align-items:baseline;gap:20px;line-height:1.55;margin-top:9px}
-.date{color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px}
-.share{color:var(--muted);white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums;justify-self:end}
-footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;color:var(--muted);font-size:13px}
-.print-only{display:none}
-@media screen and (min-width:691px){
-  #about{display:block}
-  .intro{display:contents}
-  .portrait{float:right;width:25%;margin:9px 0 16px 6%}
-  #about::after{content:"";display:block;clear:both}
-}
-@media screen and (max-width:840px){
-  .wrap{width:89%}#about{grid-template-columns:minmax(0,1fr) 27%;column-gap:5%}
-  nav div{gap:23px}.contact{gap:7px 18px}.contact a{font-size:14px}
-  .papers li{gap:12px}h3{font-size:21px}
-}
-@media screen and (max-width:690px){
-  nav{padding:16px 0 14px}.mark svg{width:31px;height:31px}
-  nav div{gap:clamp(12px,3.7vw,22px)}nav a{font-size:13px}
-  #about{display:grid;grid-template-columns:minmax(0,1fr) min(28vw,125px);gap:20px 12px;padding-top:30px}
-  .intro{display:contents}.bio,.contact{grid-column:1/-1;margin-top:0}
-  h1{font-size:clamp(32px,8.2vw,47px);letter-spacing:-.04em}
-  .chinese{display:block;margin:8px 0 0;font-size:21px}
-  .bio{font-size:16px}.contact{gap:10px 20px}.contact a{font-size:14px}
-  h2{font-size:27px;gap:12px}h3{font-size:21px}
-  section{margin-top:37px}
-  .papers li{display:block;padding:17px 0}.papers li:last-child{padding-bottom:0}
-  .resources{margin-top:8px;gap:20px}.resources a{line-height:1.75}
-  .records li{grid-template-columns:81px 1fr;gap:2px 10px;margin-top:14px}
-  .date{font-size:14px}
-  .share{grid-column:2;justify-self:start}
-  footer{margin-top:35px}
-}
-@media(max-width:380px){.mark{display:none}nav div{width:100%;justify-content:space-between;gap:6px}.chinese{font-size:19px}h1{font-size:clamp(28px,8.45vw,32px)}}
-@page{size:A4;margin:14mm 17mm}
-@media print{
-  h1 b{font-weight:400}
-  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body{font-size:10pt;line-height:1.4}.wrap{width:100%}
-  nav,footer,.contact,.bio,.portrait{display:none}
-  .print-only{display:block}
-  #about{display:block;padding:0}
-  h1{font-size:30pt;margin:0 0 4pt}
-  .print-contact{font-size:10pt;line-height:1.5}
-  .print-contact a+a{margin-left:12pt}
-  section{margin-top:19pt}
-  h2{font-size:16pt;margin-bottom:4pt}
-  h3{font-size:12pt;line-height:1.2;letter-spacing:0}
-  a{color:var(--accent);text-decoration:none}
-  .papers li{padding:12pt 0;gap:8pt;display:grid;grid-template-columns:minmax(0,1fr) auto;break-inside:avoid}
-  .papers p,.venue,.resources a,.date,.share{font-size:9.5pt;line-height:1.35}
-  .papers p{margin-top:2pt}.venue{display:block}
-  .resources{margin-top:0;gap:7pt}
-  .records{margin-top:10pt}
-  .records li{display:grid;grid-template-columns:71pt 1fr auto;gap:7pt;margin-top:3pt;line-height:1.35;font-size:9.5pt}
-  .records li+li{margin-top:8pt}
-}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body id="top">
 <div class="wrap">
@@ -130,7 +23,7 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
   </a>
   <div>
     <a href="#honors">Honors</a>
-    <a href="#publications">Publications</a>
+    <a href="publications/">Publications</a>
     <a href="Kaiwen-Yang-CV.pdf" aria-label="Curriculum vitae, PDF">CV <span aria-hidden="true">↗</span></a>
   </div>
 </nav>
@@ -185,14 +78,14 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
     <li>
       <div>
         <h3><a href="https://arxiv.org/abs/2608.05390">The Brunn–Minkowski inequality for the Gaussian measure</a></h3>
-        <p><strong>Kai-Wen Yang</strong> · 2026</p>
+        <p><strong>Kaiwen Yang</strong> · 2026</p>
       </div>
       <div class="resources"><a href="https://arxiv.org/abs/2608.05390">arXiv:2608.05390</a><a href="https://arxiv.org/pdf/2608.05390" aria-label="PDF of the Gaussian measure paper">PDF ↗</a></div>
     </li>
     <li>
       <div>
         <h3><a href="https://doi.org/10.1016/j.aim.2026.110886">Sharp quantitative stability for the Minkowski first inequality via a quadratic estimate for the cone-volume measure</a></h3>
-        <p>Yu-De Liu, Ge Xiong, and <strong>Kai-Wen Yang</strong></p>
+        <p>Yu-De Liu, Ge Xiong, and <strong>Kaiwen Yang</strong></p>
         <div class="venue"><em>Advances in Mathematics</em> 492 (2026), 110886</div>
       </div>
       <div class="resources"><a href="https://doi.org/10.1016/j.aim.2026.110886" aria-label="DOI for the Advances in Mathematics paper">DOI ↗</a></div>
@@ -200,7 +93,7 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
     <li>
       <div>
         <h3><a href="https://doi.org/10.1016/j.jde.2026.114937">The Brunn–Minkowski inequality for the generalized Gaussian distribution</a></h3>
-        <p>Ge Xiong and <strong>Kai-Wen Yang</strong></p>
+        <p>Ge Xiong and <strong>Kaiwen Yang</strong></p>
         <div class="venue"><em>Journal of Differential Equations</em> 490 (2027), 114937</div>
       </div>
       <div class="resources"><a href="https://arxiv.org/abs/2605.24472">arXiv:2605.24472</a><a href="https://doi.org/10.1016/j.jde.2026.114937" aria-label="DOI for the Journal of Differential Equations paper">DOI ↗</a></div>
@@ -214,6 +107,8 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
       <div class="resources"><a href="https://doi.org/10.1090/proc/17647" aria-label="DOI for the Proceedings of the AMS paper">DOI ↗</a></div>
     </li>
   </ol>
+  <a class="all-link" href="publications/">View all publications <span aria-hidden="true">→</span></a>
+  <a class="print-only" href="https://kaiwenyang0513-cell.github.io/publications/">Full publication list ↗</a>
 </section>
 
 </main>
