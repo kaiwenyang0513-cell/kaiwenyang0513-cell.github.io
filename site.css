@@ -58,23 +58,30 @@ h3 a:hover{text-decoration:underline;text-underline-offset:4px}
   .records li{grid-template-columns:94px minmax(0,1fr) max-content;column-gap:12px}
 }
 @media screen and (max-width:800px){
-  .share .institution{display:none}
-  .share::first-letter{text-transform:uppercase}
+  .records li{grid-template-columns:60px minmax(0,1fr) max-content;column-gap:10px}
 }
-@media screen and (max-width:600px){
-  .records li{grid-template-columns:4.2ch minmax(0,1fr) max-content;column-gap:8px;font-size:clamp(12px,3.55vw,15px)}
+@media screen and (max-width:725px){
+  .suffix{display:none}
+}
+@media screen and (max-width:630px){
+  .records li{grid-template-columns:4.2ch minmax(0,1fr) max-content;column-gap:7px;font-size:clamp(12px,3.55vw,15px)}
   .year,.share{font-size:.92em}
   .full-level{display:none}
   .short-level{display:inline}
 }
 @media screen and (max-width:560px){
-  .suffix{display:none}
-  .records li{column-gap:6px}
+  .share .university{display:none}
+}
+@media screen and (max-width:470px){
+  .records li{column-gap:5px}
+  .excellence .award{font-size:3.28vw;letter-spacing:-.012em}
+  .excellence .share{font-size:3vw;letter-spacing:-.012em}
+}
+@media screen and (max-width:420px){
+  #honors{margin-inline:-1.5vw}
 }
 @media screen and (max-width:365px){
-  .records li{letter-spacing:-.015em;column-gap:4px}
-}
-@media screen and (max-width:345px){
+  .records li{grid-template-columns:3.9ch minmax(0,1fr) max-content;letter-spacing:-.015em;column-gap:4px}
   #honors{margin-inline:-2vw}
 }
 footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;color:var(--muted);font-size:13px}
