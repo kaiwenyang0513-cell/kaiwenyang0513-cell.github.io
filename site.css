@@ -88,6 +88,8 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
   body{font-size:10pt;line-height:1.4}.wrap{width:100%}
   nav,footer,.contact,.bio,.portrait{display:none}
   .print-only{display:block}
+  .bio.research{display:block;margin-top:5pt;font-size:9.5pt;line-height:1.36}
+  .research p+p{margin-top:4pt}
   #about{display:block;padding:0}
   h1{font-size:30pt;margin:0 0 4pt}
   .print-contact{font-size:10pt;line-height:1.5}
