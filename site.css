@@ -64,7 +64,7 @@ h3 a:hover{text-decoration:underline;text-underline-offset:4px}
   .full-level{display:none}
   .short-level{display:inline}
 }
-@media screen and (max-width:470px){
+@media screen and (max-width:510px){
   .suffix{display:none}
   .records li{column-gap:6px}
 }
