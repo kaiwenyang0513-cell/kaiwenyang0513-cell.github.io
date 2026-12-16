@@ -59,7 +59,7 @@ h3 a:hover{text-decoration:underline;text-underline-offset:4px}
   .records li{grid-template-columns:94px minmax(0,1fr) max-content;column-gap:12px}
 }
 @media screen and (max-width:600px){
-  .records li{grid-template-columns:6.9ch minmax(0,1fr) max-content;column-gap:8px;font-size:clamp(12px,3.8vw,15px)}
+  .records li{grid-template-columns:4.2ch minmax(0,1fr) max-content;column-gap:8px;font-size:clamp(12px,3.55vw,15px)}
   .year,.share{font-size:.92em}
   .full-level{display:none}
   .short-level{display:inline}
