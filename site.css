@@ -46,10 +46,19 @@ h3 a:hover{text-decoration:underline;text-underline-offset:4px}
 .papers strong{font-weight:600;color:#2b4242}
 .resources{gap:16px}
 .resources a{font-size:14px;white-space:nowrap}
-.records{margin-top:18px}
-.records li{display:grid;grid-template-columns:135px 1fr auto;align-items:baseline;gap:20px;line-height:1.55;margin-top:9px}
-.date{color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px}
-.share{color:var(--muted);white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums;justify-self:end}
+#honors{--honor-muted:#60728d;--honor-line:#dfe6f0}
+#honors h2{font-family:inherit;font-size:13px;line-height:1.45;font-weight:650;text-transform:uppercase;letter-spacing:.12em;color:var(--honor-muted);gap:13px;border-bottom:1px solid var(--honor-line);padding-bottom:13px;margin:0}
+#honors h2::before{content:"";height:3px;width:18px;flex:none;border-radius:3px;background:#3455da}
+#honors h2::after{content:none}
+.records{margin-top:22px;display:grid;gap:21px}
+.records li{display:flex;align-items:center;justify-content:space-between;gap:12px 22px;min-height:65px;padding:16px 20px;color:#172237;background:white;border:1px solid var(--honor-line);border-radius:10px;line-height:1.5;break-inside:avoid}
+.award{font-size:16.5px;text-wrap:pretty}
+.year{white-space:nowrap}
+.share{font-size:14.5px;color:var(--honor-muted);text-align:right;text-wrap:balance}
+.share .rate{white-space:nowrap}
+@media screen{
+  #honors{padding-block:27px 33px;background:#f8fafc;box-shadow:0 0 0 100vmax #f8fafc;clip-path:inset(0 -100vmax)}
+}
 footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;color:var(--muted);font-size:13px}
 .print-only{display:none}
 @media screen and (min-width:691px){
@@ -75,13 +84,16 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
   section{margin-top:37px}
   .papers li{display:block;padding:17px 0}.papers li:last-child{padding-bottom:0}
   .resources{margin-top:8px;gap:20px}.resources a{line-height:1.75}
-  .records li{grid-template-columns:81px 1fr;gap:2px 10px;margin-top:14px}
-  .date{font-size:14px}
-  .share{grid-column:2;justify-self:start}
+  #honors{padding-block:23px 26px}
+  #honors h2{padding-bottom:12px;font-size:12px}
+  .records{gap:12px;margin-top:17px}
+  .records li{flex-direction:column;align-items:flex-start;gap:5px;min-height:0;padding:14px 16px}
+  .award{font-size:16px}
+  .share{text-align:left;font-size:14px;text-wrap:pretty}
   footer{margin-top:35px}
 }
 @media(max-width:380px){.mark{display:none}nav div{width:100%;justify-content:space-between;gap:6px}.chinese{font-size:19px}h1{font-size:clamp(28px,8.45vw,32px)}}
-@page{size:A4;margin:14mm 17mm}
+@page{size:A4;margin:12mm 15mm}
 @media print{
   h1 b{font-weight:400}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -94,17 +106,21 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line);margin-top:56px;colo
   h1{font-size:30pt;margin:0 0 4pt}
   .print-contact{font-size:10pt;line-height:1.5}
   .print-contact a+a{margin-left:12pt}
-  section{margin-top:19pt}
+  section{margin-top:14pt}
   h2{font-size:16pt;margin-bottom:4pt}
   h3{font-size:12pt;line-height:1.2;letter-spacing:0}
   a{color:var(--accent);text-decoration:none}
-  .papers li{padding:12pt 0;gap:8pt;display:grid;grid-template-columns:minmax(0,1fr) auto;break-inside:avoid}
-  .papers p,.venue,.resources a,.date,.share{font-size:9.5pt;line-height:1.35}
+  .papers li{padding:7.5pt 0;gap:8pt;display:grid;grid-template-columns:minmax(0,1fr) auto;break-inside:avoid}
+  .papers p,.venue,.resources a{font-size:9.5pt;line-height:1.35}
   .papers p{margin-top:2pt}.venue{display:block}
   .resources{margin-top:0;gap:7pt}
-  .records{margin-top:10pt}
-  .records li{display:grid;grid-template-columns:71pt 1fr auto;gap:7pt;margin-top:3pt;line-height:1.35;font-size:9.5pt}
-  .records li+li{margin-top:8pt}
+  #honors h2{font-size:10pt;gap:7pt;padding-bottom:5pt}
+  #honors h2::before{height:2pt;width:13pt}
+  .records{margin-top:7pt;gap:4pt}
+  .records li{min-height:0;padding:3.75pt 8pt;line-height:1.35;gap:8pt;border-radius:4pt}
+  .award{font-size:9.5pt}
+  .share{font-size:9pt}
+
 }
 
 .all-link{display:inline-block;margin-top:11px;font-weight:500;font-size:15px}
